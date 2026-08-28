@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: takwayzz
-    runtime: static
-    buildCommand: ""
-    staticPublishPath: .
